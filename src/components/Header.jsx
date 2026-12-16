@@ -105,11 +105,11 @@ export function Header({ onSelectProduct, onNavigate }) {
               <span className="w-5 h-5 border border-white/80 flex items-center justify-center relative shrink-0">
                 <span className="w-1.5 h-1.5 bg-[#dff140] transition-transform duration-300 group-hover:scale-125" />
               </span>
-              <span className="flex flex-col leading-none">
-                <span className="text-[1.05rem] font-bold tracking-[0.22em] uppercase">
+              <span className="flex flex-col leading-none whitespace-nowrap">
+                <span className="text-[0.92rem] lg:text-[1rem] font-bold tracking-[0.16em] uppercase">
                   {siteConfig.brand.name}
                 </span>
-                <span className="text-[0.55rem] tracking-[0.26em] text-white/55 uppercase mt-0.5">
+                <span className="text-[0.55rem] tracking-[0.24em] text-white/55 uppercase mt-0.5">
                   {siteConfig.brand.subName}
                 </span>
               </span>

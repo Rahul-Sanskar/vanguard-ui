@@ -5,15 +5,15 @@
  */
 export const siteConfig = {
   brand: {
-    name: 'VANGUARD',
+    name: 'BHAVYA ENTERPRISES',
     subName: 'ENGINEERING WORKS',
-    legalName: 'Vanguard Engineering Works Ltd.',
+    legalName: 'Bhavya Enterprises Engineering Works',
     shortTag: 'PRECISION & HEAVY ENGINEERING WORKS',
     tagline: 'Engineering critical infrastructure, heavy fabrication, and micron-precision machinery at industrial scale.',
-    email: 'rfq@vanguard-engworks.com',
-    pressEmail: 'projects@vanguard-engworks.com',
-    location: 'ISO 9001 // ASME U-STAMP // PLANT HQ: 41.4993° N, 81.6944° W',
-    copyright: '© 2026 VANGUARD ENGINEERING WORKS LTD. ALL RIGHTS RESERVED.',
+    email: 'rfq@bhavyaenterprises.com',
+    pressEmail: 'projects@bhavyaenterprises.com',
+    location: 'ISO 9001 // ASME U-STAMP // HEAVY ENGINEERING WORKS',
+    copyright: '© 2026 BHAVYA ENTERPRISES. ALL RIGHTS RESERVED.',
   },
 
   navDomains: [
@@ -186,7 +186,7 @@ export const siteConfig = {
   ],
 
   companyMenu: {
-    title: 'Vanguard Engineering Works',
+    title: 'Bhavya Enterprises',
     description:
       'An industrial engineering and heavy manufacturing enterprise delivering turnkey structural fabrication, 5-axis CNC machining, turbine works, and robotic automation.',
     links: [
@@ -507,13 +507,13 @@ export const siteConfig = {
       id: 'bridge-girder-contract',
       date: 'OCT 06, 2026',
       category: 'INFRASTRUCTURE',
-      title: 'Vanguard Completes 14,500-Ton Orthotropic Steel Deck Fabrication for North Harbor Crossing',
+      title: 'Bhavya Enterprises Completes 14,500-Ton Orthotropic Steel Deck Fabrication for North Harbor Crossing',
       excerpt:
         'Delivered six weeks ahead of schedule using automated submerged-arc gantry welding and 3D laser-scanned trial assembly across Plant-02.',
       image: '/media/news-bridge.jpg',
       readTime: '6 MIN READ',
       body: [
-        'Large-span maritime bridge superstructures demand millimeter-level geometric fidelity across thousands of tons of high-strength thermo-mechanically rolled steel. For the North Harbor Crossing, Vanguard Engineering Works fabricated 64 orthotropic box-girder segments weighing up to 175 metric tons each.',
+        'Large-span maritime bridge superstructures demand millimeter-level geometric fidelity across thousands of tons of high-strength thermo-mechanically rolled steel. For the North Harbor Crossing, Bhavya Enterprises fabricated 64 orthotropic box-girder segments weighing up to 175 metric tons each.',
         'Every girder underwent automated multi-wire submerged-arc welding monitored continuously by ForgeOS weld-parameter logging, followed by 100% phased-array ultrasonic inspection and full-scale digital trial fit-up using terrestrial laser scanners.',
         'By validating splice-plate alignment digitally prior to barge loadout, field erection crews achieved zero-rework bolting on site—compressing the critical-path marine lifting window by six full weeks.',
       ],
@@ -528,7 +528,7 @@ export const siteConfig = {
         readTime: '4 MIN READ',
         image: '/media/cap-turbine.jpg',
         body: [
-          'When an unscheduled outage sidelined a 600 MW combined-cycle turbine unit, Vanguard mobilized three parallel shifts in Plant-01 to reverse-engineer, CNC-mill, and ultrasonically qualify 112 replacement nickel-alloy rotor blades.',
+          'When an unscheduled outage sidelined a 600 MW combined-cycle turbine unit, Bhavya Enterprises mobilized three parallel shifts in Plant-01 to reverse-engineer, CNC-mill, and ultrasonically qualify 112 replacement nickel-alloy rotor blades.',
           'Following automated HVOF journal restoration and high-speed vacuum balancing to ISO 1940 G1.0, the rotor returned to service 11 days earlier than legacy OEM lead times.',
         ],
       },
@@ -541,7 +541,7 @@ export const siteConfig = {
         readTime: '5 MIN READ',
         image: '/media/cap-robotics.jpg',
         body: [
-          'Heavy off-highway dump truck frames involve over 400 meters of thick-plate multi-pass structural welds. Vanguard engineered and commissioned a synchronized 12-robot tandem welding complex integrated directly into the client’s ERP.',
+          'Heavy off-highway dump truck frames involve over 400 meters of thick-plate multi-pass structural welds. Bhavya Enterprises engineered and commissioned a synchronized 12-robot tandem welding complex integrated directly into the client’s ERP.',
           'Structured-light 3D vision compensates dynamically for thermal distortion, holding repeatable penetration and leg-length tolerances across 24-hour lights-out shifts.',
         ],
       },
@@ -554,7 +554,7 @@ export const siteConfig = {
         readTime: '7 MIN READ',
         image: '/media/cap-piping.jpg',
         body: [
-          'Executing complex alloy welding offshore multiplies cost and schedule risk. Vanguard converted a stick-built piping package into 14 plug-and-play modular process skids fabricated under controlled workshop conditions.',
+          'Executing complex alloy welding offshore multiplies cost and schedule risk. Bhavya Enterprises converted a stick-built piping package into 14 plug-and-play modular process skids fabricated under controlled workshop conditions.',
           'Every spool passed orbital weld radiography, helium leak verification, and full factory acceptance testing before direct roll-on/roll-off barge shipment.',
         ],
       },
@@ -574,7 +574,7 @@ export const siteConfig = {
         'How digital metrology, 5-axis lights-out CNC automation, and closed-loop QA eliminate the tradeoff between heavy tonnage and micron accuracy.',
       paragraphs: [
         'Historically, heavy engineering shops split into two separate worlds: high-tonnage structural steel yards working to millimeter tolerances, and boutique precision machine shops limited to small batch parts.',
-        'At Vanguard Engineering Works, we fuse both disciplines under one roof—pairing 200-ton cranage and 140mm heavy plate fabrication with laser-tracked 5-axis machining and automated digital twin inspection.',
+        'At Bhavya Enterprises, we fuse both disciplines under one roof—pairing 200-ton cranage and 140mm heavy plate fabrication with laser-tracked 5-axis machining and automated digital twin inspection.',
       ],
     },
     {
@@ -589,7 +589,7 @@ export const siteConfig = {
         'Why software-defined fabrication plants, modular pre-assembly, and vertical supply chains are essential to deliver next-generation infrastructure on time.',
       paragraphs: [
         'Mega-projects routinely slip years behind schedule because engineering design, procurement, heavy fabrication, and field erection operate in disconnected silos.',
-        'By uniting Tekla/CAD engineering, robotic fabrication, NDT certification, and modular trial assembly inside ForgeOS, Vanguard compresses delivery timelines by up to 40% with complete material traceability.',
+        'By uniting Tekla/CAD engineering, robotic fabrication, NDT certification, and modular trial assembly inside ForgeOS, Bhavya Enterprises compresses delivery timelines by up to 40% with complete material traceability.',
       ],
     },
   ],

@@ -1,4 +1,4 @@
-# Vanguard Engineering Works — Industrial & Precision Engineering UI (Anduril-Style)
+# bhavyaenterprises-ui — Bhavya Enterprises Engineering Works
 
 Built with **React 19 + Vite + Tailwind CSS v4 + Three.js + Lenis Smooth Scroll**, featuring **real HD looping industrial engineering videos and verified high-resolution engineering photography**.
 
